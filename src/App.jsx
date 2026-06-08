@@ -6,7 +6,7 @@ import { Toaster } from "./components/ui/toaster";
 function App() {
   return (
     <div className="App">
-      <BrowserRouter basename="/portfolio1/">
+      <BrowserRouter>
         <Routes>
           <Route path="/" element={<Portfolio />} />
         </Routes>
