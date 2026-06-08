@@ -16,7 +16,7 @@ export const profile = {
   currentFocus: "MERN Stack · Spring Boot · System Design",
 };
 
-export const aboutLong = `I'm a Software Engineering student at Chandigarh University pursuing B.E. in Artificial Intelligence & Machine Learning (2022 – 2026). I enjoy building complete applications — designing the frontend, handling backend logic and shaping the database layer.
+export const aboutLong = `I'm a Software Engineering student at Chandigarh University pursuing B.E. in Artificial Intelligence & Machine Learning (AIML) (2022 – 2026). I enjoy building complete applications — designing the frontend, handling backend logic and shaping the database layer.
 
 I have hands-on experience with the MERN stack and Java Spring Boot, along with a solid understanding of Data Structures, OOP and DBMS. What sets me apart is that I don't just write code — I try to understand how systems work, keep things structured and build applications that feel both functional and genuinely user-friendly.
 
@@ -184,7 +184,7 @@ export const projects = [
 export const education = [
   {
     school: "Chandigarh University",
-    degree: "B.E. · Artificial Intelligence & Machine Learning",
+    degree: "B.E. · Artificial Intelligence & Machine Learning (AIML)",
     period: "2022 – 2026",
     location: "Punjab, India",
     notes: [
